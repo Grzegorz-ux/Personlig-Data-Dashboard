@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Personal Data Dashboard</h1>
+
+    <form id="dataForm">
+      <input type="text" id="title" placeholder="Tittel" required />
+      <input type="text" id="author" placeholder="Forfatter/Detalj" required />
+      <input type="text" id="category" placeholder="Kategori" required />
+      <input type="number" id="pages" placeholder="Antall" required />
+      <button type="submit">Legg til</button>
+    </form>
+
+    <div class="controls">
+      <label for="filter">Filter:</label>
+      <select id="filter">
+        <option value="all">Alle</option>
+      </select>
+      <button id="sortAsc">Sort A-Z</button>
+      <button id="sortDesc">Sort Z-A</button>
+      <button id="clearAll">Slett alt</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+
+    <div id="list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
